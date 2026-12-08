@@ -1,0 +1,6 @@
+{
+  "name": "KavachPrime — 2026 Insurance Advisory & Comparison",
+  "description": "Top-rated Indian insurance landing page featuring 2026 trending Health, Term Life, EV Motor, and Cyber Shield plans, interactive premium calculator, IRDAI claim ratios, and ad-ready responsive slots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
