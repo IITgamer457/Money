@@ -1,8 +1,29 @@
+# Dependencies
 node_modules/
+
+# Build & Vite cache
 build/
 dist/
+.vite/
+*.tsbuildinfo
+
+# Netlify local state
+.netlify/
+
+# Coverage & logs
 coverage/
-.DS_Store
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Environment files
 .env*
 !.env.example

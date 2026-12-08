@@ -56,3 +56,10 @@ This repository is pre-configured for Netlify:
 
 3. **AdSense / Ad Manager (`public/ads.txt`)**:
    - Before enabling programmatic display ads, update `public/ads.txt` with your verified publisher ID.
+
+## GitHub Repository & CI Workflow
+
+- **Automated CI (`.github/workflows/ci.yml`)**: Every push or pull request to `main` / `master` runs `npm run lint` (`tsc --noEmit`) and `npm run build`, uploading the compiled `dist/` bundle as a workflow artifact.
+- **GitHub Pages / Subpath Hosting**: Set `VITE_BASE_PATH=/your-repo-name/` when building if deploying under a subpath rather than a root domain.
+- **Community & Standards**: Includes `.editorconfig`, `LICENSE` (MIT), `.gitignore`, issue templates, and pull request checklist templates.
+
