@@ -57,9 +57,12 @@ This repository is pre-configured for Netlify:
 3. **AdSense / Ad Manager (`public/ads.txt`)**:
    - Before enabling programmatic display ads, update `public/ads.txt` with your verified publisher ID.
 
-## GitHub Repository & CI Workflow
+## GitHub Repository, CI & GitHub Pages
 
-- **Automated CI (`.github/workflows/ci.yml`)**: Every push or pull request to `main` / `master` runs `npm run lint` (`tsc --noEmit`) and `npm run build`, uploading the compiled `dist/` bundle as a workflow artifact.
-- **GitHub Pages / Subpath Hosting**: Set `VITE_BASE_PATH=/your-repo-name/` when building if deploying under a subpath rather than a root domain.
+- **Deploy to GitHub Pages (`.github/workflows/deploy-pages.yml`)**:
+  1. Push this repository to GitHub (`main` or `master` branch).
+  2. Open **Repository Settings → Pages → Build and deployment → Source** and select **GitHub Actions** (do *not* select "Deploy from a branch `main` root", as GitHub Pages must serve the built `dist/` folder rather than raw `.tsx` files).
+  3. Production builds use relative `./` asset paths and bundled images automatically, so both subpath URLs (`https://<user>.github.io/<repo>/`) and custom domains load without blank screens.
+- **Automated CI (`.github/workflows/ci.yml`)**: Every push or pull request runs `npm run lint` (`tsc --noEmit`) and `npm run build`.
 - **Community & Standards**: Includes `.editorconfig`, `LICENSE` (MIT), `.gitignore`, issue templates, and pull request checklist templates.
 

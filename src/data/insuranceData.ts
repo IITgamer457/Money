@@ -1,3 +1,9 @@
+import heroFamilyImg from '../assets/images/hero_family_protection_1796708363728.jpg';
+import planHealthImg from '../assets/images/plan_health_hospital_1796708364534.jpg';
+import planTermImg from '../assets/images/plan_term_legacy_1796708364807.jpg';
+import planEvMotorImg from '../assets/images/plan_ev_motor_1796708365405.jpg';
+import planCyberImg from '../assets/images/plan_cyber_shield_1796708364908.jpg';
+
 export type Language = 'en' | 'hi';
 
 export type PlanCategory = 'all' | 'health' | 'term' | 'ev_motor' | 'cyber';
@@ -73,7 +79,7 @@ export const OFFICIAL_LINKS = {
   ombudsman: 'https://www.cioins.co.in/',
 } as const;
 
-export const HERO_IMAGE = '/src/assets/images/hero_family_protection_1796708363728.jpg';
+export const HERO_IMAGE = heroFamilyImg;
 
 export const TRENDING_PLANS: TrendingPlan[] = [
   {
@@ -96,7 +102,7 @@ export const TRENDING_PLANS: TrendingPlan[] = [
       en: 'From ₹520 / mo',
       hi: 'शुरुआत ₹520 / माह',
     },
-    image: '/src/assets/images/plan_health_hospital_1796708364534.jpg',
+    image: planHealthImg,
     imageAlt: {
       en: 'Modern sunlit multi-specialty hospital atrium representing cashless health insurance access across India',
       hi: 'पूरे भारत में कैशलेस स्वास्थ्य बीमा सुविधा दर्शाता आधुनिक मल्टी-स्पेशलिटी अस्पताल का एट्रियम',
@@ -168,7 +174,7 @@ export const TRENDING_PLANS: TrendingPlan[] = [
       en: 'From ₹610 / mo',
       hi: 'शुरुआत ₹610 / माह',
     },
-    image: '/src/assets/images/plan_term_legacy_1796708364807.jpg',
+    image: planTermImg,
     imageAlt: {
       en: 'Indian couple reviewing long-term family financial protection plans at an oak table',
       hi: 'लंबे समय की वित्तीय सुरक्षा योजना की समीक्षा करते हुए भारतीय दंपत्ति',
@@ -240,7 +246,7 @@ export const TRENDING_PLANS: TrendingPlan[] = [
       en: 'From ₹2,094 / yr',
       hi: 'शुरुआत ₹2,094 / वर्ष',
     },
-    image: '/src/assets/images/plan_ev_motor_1796708365405.jpg',
+    image: planEvMotorImg,
     imageAlt: {
       en: 'Sleek electric SUV plugged into a modern home wallbox charger at twilight',
       hi: 'आधुनिक होम चार्जर से जुड़ी हुई प्रीमियम इलेक्ट्रिक एसयूवी कार',
@@ -303,7 +309,7 @@ export const TRENDING_PLANS: TrendingPlan[] = [
       en: 'From ₹149 / mo',
       hi: 'शुरुआत ₹149 / माह',
     },
-    image: '/src/assets/images/plan_cyber_shield_1796708364908.jpg',
+    image: planCyberImg,
     imageAlt: {
       en: 'Smartphone displaying biometric payment security on a clean stone desk beside an ultrabook',
       hi: 'सुरक्षित डिजिटल पेमेंट और बायोमेट्रिक सुरक्षा दर्शाता स्मार्टफोन और लैपटॉप',
